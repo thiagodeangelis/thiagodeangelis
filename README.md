@@ -84,17 +84,6 @@ Sou **desenvolvedor frontend em formação**, estudante de **Análise e Desenvol
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  
-  ![Thiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=thiagodeangelis&show_icons=true&theme=radical)
-  
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thiagodeangelis&layout=compact&theme=radical)
-  
-</div>
-
----
 
 ## 🎯 Diferenciais
 
